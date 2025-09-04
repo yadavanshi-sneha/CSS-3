@@ -1,0 +1,35 @@
+/*  Universal selector */
+/* *{
+    font-family: "Courier New";
+    background-color:yellow ;
+} */
+
+
+/* element selector  */
+/* h3{ 
+      color:purple; 
+} 
+
+li{
+     color:black;
+} */
+
+/* Id selector */
+ /* #login {
+     background-color:yellow;
+} 
+ #signup {
+    background-color: #b92b27;
+    color: white;
+ } */
+
+ /*  class selector */
+.upvote {
+    background-color: green;
+
+} 
+
+/*  Grouping selector */
+   /* h1,p,div{
+           background-color:purple;
+   } */
